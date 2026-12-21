@@ -1,20 +1,20 @@
-'use strict';
+import fs from 'fs';
 
-const fs = require('fs');
+import log from 'cl.jotacalderon.cf.framework/lib/log.js';
+import response from 'cl.jotacalderon.cf.framework/lib/response.js';
 
-const logger = require('cl.jotacalderon.cf.framework/lib/log')(__filename);
-const response = require('cl.jotacalderon.cf.framework/lib/response');
+import domain from '../domain.js';
+import view from '../view.js';
 
-const domain = require('../domain');
-const view = require('../view');
+import constants from './constants.js';
 
-const constants = require('./constants');
+const logger = log(import.meta.filename);
 
 const baseFolder = process.cwd() + '/frontend/';
 
 const frontFolder = 'assets/domains/';
 
-module.exports = {
+export default {
   index: async function (req, res) {
     try {
       res.render(await view('index', req.headers.host), {

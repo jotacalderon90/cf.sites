@@ -1,13 +1,13 @@
-'use strict';
+import fs from 'fs';
+import path from 'path';
 
-const fs = require('fs');
-const path = require('path');
+import { DateTime } from 'luxon';
 
-const { DateTime } = require('luxon');
+import log from 'cl.jotacalderon.cf.framework/lib/log.js';
 
-const logger = require('cl.jotacalderon.cf.framework/lib/log')(__filename);
+import constants from './constants.js';
 
-const constants = require('./constants');
+const logger = log(import.meta.filename);
 
 const stats = function (path) {
   return new Promise(function (resolve) {
@@ -21,7 +21,7 @@ const stats = function (path) {
   });
 };
 
-module.exports = {
+export default {
   sitemap: async function (host) {
     try {
       const pathDomain = process.cwd() + '/frontend/assets/domains/' + host;

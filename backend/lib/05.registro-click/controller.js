@@ -1,8 +1,6 @@
-'use strict';
+import response from 'cl.jotacalderon.cf.framework/lib/response.js';
 
-const response = require('cl.jotacalderon.cf.framework/lib/response');
-
-module.exports = {
+export default {
   /*
   *20260729:
   siempre response success

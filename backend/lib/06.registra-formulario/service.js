@@ -1,11 +1,11 @@
-'use strict';
+import { DateTime } from "luxon";
 
-const { DateTime } = require("luxon");
+import log from 'cl.jotacalderon.cf.framework/lib/log.js';
+import request from 'cl.jotacalderon.cf.framework/lib/request.js';
 
-const logger = require('cl.jotacalderon.cf.framework/lib/log')(__filename);
-const request = require('cl.jotacalderon.cf.framework/lib/request');
+import constants from './constants.js';
 
-const constants = require('./constants');
+const logger = log(import.meta.filename);
 
 const objectToCSVRow = function objectToCSVRow(obj, delimiter = ',') {
   // Validar que sea un objeto
@@ -39,7 +39,7 @@ const objectToCSVRow = function objectToCSVRow(obj, delimiter = ',') {
   return values.join(delimiter);
 }
 
-module.exports = {
+export default {
   form_register: async function (input) {
     try {
       

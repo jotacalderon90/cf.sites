@@ -1,8 +1,6 @@
-'use strict';
+import controlador from './lib/05.registro-click/controller.js';
 
-const controlador = require('./lib/05.registro-click/controller');
-
-module.exports = {
+export default {
   /**
    * @swagger
    * /api/www/registro-click:

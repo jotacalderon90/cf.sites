@@ -1,8 +1,6 @@
-'use strict';
+import controlador from './lib/06.registra-formulario/controller.js';
 
-const controlador = require('./lib/06.registra-formulario/controller');
-
-module.exports = {
+export default {
   /**
    * @swagger
    * /api/www/form-register:

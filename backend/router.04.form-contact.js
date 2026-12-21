@@ -1,8 +1,6 @@
-'use strict';
+import controlador from './lib/04.form-contact/controller.js';
 
-const controlador = require('./lib/04.form-contact/controller');
-
-module.exports = {
+export default {
   /**
    * @swagger
    * /api/www/form-contact:

@@ -1,11 +1,9 @@
-'use strict';
-
-const { z } = require('zod');
+import { z } from 'zod';
 
 const noHtmlChars = (val) => !/[<>&"']/.test(val);
 const noTextChars = (val) => !/javascript|vbscript|onerror|onload/i.test(val);
 
-module.exports = {
+export default {
   form_contact: z
     .object({
       email: z
