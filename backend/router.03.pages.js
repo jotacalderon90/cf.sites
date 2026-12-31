@@ -29,6 +29,13 @@ export default {
    *       - Views
    *     summary: Obtener pagina del sitio
    *     description: Obtener pagina del sitio
+   *     parameters:
+   *       - in: path
+   *         name: path
+   *         required: true
+   *         description: Ruta o slug de la página del sitio (sin extensión .html)
+   *         schema:
+   *           type: string
    *     responses:
    *       200:
    *         description: Respuesta en HTML

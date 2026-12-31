@@ -9,6 +9,27 @@ export default {
    *       - Form Contact
    *     summary: Recibe formulario de contacto
    *     description: Recibe formulario de contacto
+   *     requestBody:
+   *       required: true
+   *       content:
+   *         application/json:
+   *           schema:
+   *             type: object
+   *             required:
+   *               - email
+   *             additionalProperties: true
+   *             properties:
+   *               email:
+   *                 type: string
+   *               subject:
+   *                 type: string
+   *               message:
+   *                 type: string
+   *               template:
+   *                 type: string
+   *               g-recaptcha-response:
+   *                 type: string
+   *                 description: Requerido en producción cuando RECAPTCHA_PRIVATE está configurado
    *     responses:
    *       200:
    *         description: Respuesta en HTML

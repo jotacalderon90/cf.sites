@@ -8,7 +8,14 @@ export default {
    *     tags:
    *       - Registro de Click
    *     summary: Ejecutado en clicks como wa.me para registro
-   *     description: Ejecutado en clicks como wa.me para registro
+   *     description: Ejecutado en clicks como wa.me para registro (el controlador responde éxito directamente para dejar traza)
+   *     requestBody:
+   *       required: false
+   *       content:
+   *         application/json:
+   *           schema:
+   *             type: object
+   *             additionalProperties: true
    *     responses:
    *       200:
    *         description: OK
